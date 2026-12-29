@@ -22,7 +22,7 @@ Project Status:
 Under Development
 
 Team Members:
-T.Geethanjali
-I.Sai Sri Pranathi
-R.Vaishnavi
+T.Geethanjali; 
+I.Sai Sri Pranathi; 
+R.Vaishnavi; 
 Yashitha Makhija
