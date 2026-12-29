@@ -8,6 +8,14 @@ Objectives:
 * To measure environmental parameters.
 * To reduce dependency on conventional power sources.
 * To provide real-time weather information.
+  
+Main Components:
+* Solar Panel
+* Microcontroller
+* Temperature and Humidity Sensor
+* Other required Sensor
+* Battery
+* Connecting wires
 
 Working Principle:
 The solar panel converts sunlight into electrical energy.The generated energy powers the system through a battery.Sensors collect environmental data,which is processed by the microcontroller.
