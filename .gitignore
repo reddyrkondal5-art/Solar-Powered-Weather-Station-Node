@@ -1,0 +1,17 @@
+# Java
+target/
+*.class
+*.jar
+
+# React / Node
+node_modules/
+dist/
+build/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# ESP32 / PlatformIO
+.pio/
